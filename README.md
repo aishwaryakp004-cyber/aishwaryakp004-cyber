@@ -44,8 +44,6 @@ A menu-driven address book application developed in C.
 
 ## 🏆 Achievements & Recognition
 
-## 🏆 Achievements & Recognition
-
 - 🎓 Graduated in Electronics & Communication Engineering from VTU with a CGPA of **8.00**.
 - 🏆 Received the **"Awesome Job" Student Spot Award** from Emertxe Information Technologies for showing enthusiasm and a strong inclination towards learning during the Advanced C – Mid Module.
 
